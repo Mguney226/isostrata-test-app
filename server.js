@@ -27,7 +27,7 @@ const page = () => `<!DOCTYPE html>
 <body>
 <main>
 <h1>Isostrata test app</h1>
-<p>A small web app for testing deployments.</p>
+<p>Deployed from GitHub. Each push to the main branch creates a new version.</p>
 <dl>
 <div><dt>Version</dt><dd>${version}</dd></div>
 <div><dt>Started</dt><dd>${started.toISOString().slice(0, 19).replace("T", " ")} UTC</dd></div>
